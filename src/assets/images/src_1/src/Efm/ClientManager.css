@@ -1,0 +1,70 @@
+.client-manager {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+  
+  .client-manager h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+  }
+  
+  .client-manager ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    margin-bottom: 15px;
+  }
+  
+  .client-manager ul li {
+    background-color: #f4f4f4;
+    padding: 10px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+    width: 100%;
+    text-align: center;
+  }
+  
+  .client-manager input {
+    padding: 10px;
+    width: 60%;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+  }
+  
+  .client-manager button {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .client-manager button:hover {
+    background-color: #45a049;
+  }
+  
+  .client-manager input {
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    width: 200px;
+  }
+  
+  .client-manager button {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .client-manager button:hover {
+    background-color: #45a049;
+  }
+  

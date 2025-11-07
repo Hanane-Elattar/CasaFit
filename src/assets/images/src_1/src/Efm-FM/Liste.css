@@ -1,0 +1,62 @@
+.container {
+    margin: 20px auto;
+    width: 80%;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.stagiaire-list {
+    display: flex;
+    justify-content: space-around;  
+    flex-wrap: wrap; 
+    gap: 20px;  
+}
+
+.stagiaire-card {
+    display: flex;
+    flex-direction: column;  
+    padding: 15px;
+    width: 200px; 
+}
+
+.stagiaire-photo {
+    width: 200px;
+    height: 150px;
+    margin-bottom: 10px;
+}
+
+
+.stagiaire-info {
+    text-align: left;
+}
+
+.supprimer-btn {
+    background-color: rgb(201, 1, 1);
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.supprimer-btn:hover {
+    background-color: darkred;
+}
+
+
+button {
+    background-color: #4CAF50;
+    color: white;
+    width: 150px;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #45a049;
+}
